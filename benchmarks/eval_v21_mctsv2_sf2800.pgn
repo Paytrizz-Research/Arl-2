@@ -1,0 +1,110 @@
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-2 Pro v2.1"]
+[Black "Stockfish19_2800"]
+[Result "1/2-1/2"]
+[Opening "Italian"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 d6 5. d4 exd4 6. cxd4 Bb6 7. Nc3 Nf6 8. h3 Nxe4 9. Qe2 O-O 10. Nxe4 d5 11. Bg5 Qd7 12. Bxd5 Qxd5 13. Nc3 Qa5 14. Be3 Be6 15. Rd1 Ne7 16. Ng5 Bf5 17. d5 Bxe3 18. fxe3 Bg6 19. Qb5 Qxb5 20. Nxb5 Rad8 21. Nxc7 Rd7 22. d6 Nc8 23. Nb5 a6 24. Nc3 Rxd6 25. Kf2 Rb6 26. Rd2 h6 27. Nf3 Nd6 28. Ne5 Bf5 29. Rhd1 f6 30. Nf3 Nc4 31. Nd5 Rxb2 32. Ne7+ Kh7 33. Nxf5 Nxd2 34. Rxd2 Rxd2+ 35. Nxd2 Rc8 36. Nd4 Rc3 37. N2b3 f5 38. Ke2 Rc4 39. a3 Ra4 40. Nc2 g5 41. Kd3 g4 42. h4 f4 43. Nbd4 fxe3 44. Kxe3 h5 45. Kd3 g3 46. Ke4 b5 47. Kf4 Kh6 48. Kxg3 Rc4 49. Kf3 Kg6 50. Ke4 Rc3 51. Kf4 Kf6 52. Ke4 Kg6 53. Kf4 Kh7 54. Ke4 1/2-1/2
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_2800"]
+[Black "Arl-2 Pro v2.1"]
+[Result "0-1"]
+[Opening "Italian"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Qe2 Bc5 5. O-O d6 6. c3 a5 7. Rd1 Bb6 8. Na3 h6 9. h3 Qe7 10. Bb5 Bd7 11. d3 Ba7 12. Be3 Bxe3 13. Qxe3 g5 14. Nd2 Rg8 15. d4 Nh5 16. d5 Nb8 17. Kh2 g4 18. Rg1 Qh4 19. Bf1 g3+ 20. fxg3 Rxg3 21. Nf3 Qf6 22. Be2 Na6 23. Nb1 Ke7 24. Nbd2 Rag8 25. Nf1 Qg7 26. Qf2 Nc5 27. Nxg3 Nxg3 28. Qe3 Ncxe4 29. Bd3 Nc5 30. a4 f5 31. Bc2 f4 32. Qe1 Bf5 33. Bxf5 Nxf5 34. Rd1 Ne3 35. Nh4 Qg3+ 36. Kh1 Kf6 37. Rc1 Nd3 38. Qxg3 Rxg3 39. Rb1 e4 40. Ng6 Rxg6 41. b3 Rg3 42. Kh2 Kg5 43. b4 Kh4 44. Rbd1 f3 45. Rd2 fxg2 46. Rgxg2 Nxg2 47. Rxg2 Rxg2+ 48. Kxg2 axb4 49. c4 b3 50. Kg1 b2 51. Kh2 b1=Q 52. Kg2 Qc2+ 53. Kg1 Kg3 54. Kf1 Qd1# 0-1
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-2 Pro v2.1"]
+[Black "Stockfish19_2800"]
+[Result "0-1"]
+[Opening "Sicilian"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Bd7 5. c4 a6 6. Nc3 Nf6 7. Be2 Nc6 8. Be3 e6 9. g4 Nxd4 10. Qxd4 e5 11. Qd1 h6 12. h4 Be7 13. Rg1 Bc6 14. Qc2 Nh7 15. g5 hxg5 16. h5 Nf6 17. Rxg5 Kf8 18. O-O-O Nxe4 19. Rxe5 Nxc3 20. bxc3 Bd7 21. Red5 Be6 22. c5 Bxd5 23. Rxd5 Qa5 24. Bc4 dxc5 25. Rf5 f6 26. h6 b5 27. Be6 Rd8 28. Rf3 Rd6 29. hxg7+ Kxg7 30. Kb2 b4 31. Bh6+ Kxh6 32. Rg3 Qa3+ 33. Kb1 f5 34. Rg6+ Kxg6 35. Qxf5+ Kh6 36. Qh3+ Kg7 37. Qg4+ Kf8 38. Qf3+ Ke8 39. Bf7+ Kd8 40. Qa8+ Kc7 41. Qa7+ Kc6 42. Bh5 Rxh5 43. Qa8+ Kb5 44. Qb7+ Ka4 45. Qf3 bxc3 46. Qe4+ Ka5 47. Qc2 Rd1+ 48. Qc1 Qb2# 0-1
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_2800"]
+[Black "Arl-2 Pro v2.1"]
+[Result "1/2-1/2"]
+[Opening "Sicilian"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. f3 e5 7. Nb3 Be7 8. Be3 Be6 9. Nd5 Bxd5 10. exd5 Nb4 11. c4 a5 12. Nd2 Nd7 13. Bf2 Na6 14. Nb1 e4 15. fxe4 Bh4 16. Qd2 Nac5 17. g3 Nxe4 18. Qe2 O-O 19. gxh4 Re8 20. Kd1 Qf6 21. Be3 Ne5 22. Nd2 Nxd2 23. Bxd2 b5 24. Rg1 Nxc4 25. Bc3 Qf4 26. Bxg7 Ne3+ 27. Qxe3 Qxe3 28. Bd4+ Qxg1 29. Bxg1 Re5 30. Kd2 Rae8 31. Bf2 Rf5 32. Be3 Re4 33. Bg2 Rg4 34. Bf1 Re4 35. Bg2 Rg4 36. Rg1 Kf8 37. Ke2 Re5 38. Kd3 Rxh4 39. h3 Rb4 40. b3 a4 41. Bh6+ Ke8 42. Kc3 Rh4 43. Bd2 Rhh5 44. Bf4 Re2 45. Bf1 b4+ 46. Kd4 Rxa2 47. Bb5+ Ke7 48. Bxa4 Rh4 49. Rf1 Rc2 50. Re1+ Kf6 51. Re4 Kg6 52. Bxd6 Rd2+ 53. Ke3 Rxe4+ 54. Kxe4 f5+ 55. Ke5 Re2+ 56. Kd4 Rd2+ 57. Kc4 f4 58. Bxf4 Re2 59. Kc5 Kf5 60. Bc7 Rc2+ 61. Kb6 Rd2 62. Kc6 Rc2+ 63. Kb6 Rd2 64. Bd7+ Kf6 65. d6 Ke5 66. Bg4 Kf6 67. Bd7 Ke5 68. Bg4 Kf6 1/2-1/2
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-2 Pro v2.1"]
+[Black "Stockfish19_2800"]
+[Result "1-0"]
+[Opening "QGD"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. cxd5 cxd4 6. Qa4+ b5 7. Qxd4 b4 8. Nb5 a6 9. dxe6 axb5 10. exf7+ Ke7 11. Qxb4+ Kxf7 12. Qxb5 Bd6 13. Qb3+ Kf8 14. g3 Na6 15. Bg2 Bb4+ 16. Bd2 Bxd2+ 17. Nxd2 Ra7 18. Rc1 g6 19. Qe3 Rc7 20. Rxc7 Qxc7 21. Ne4 Qa5+ 22. Nc3 Kf7 23. a3 Qc5 24. Qd2 Qe5 25. b4 h5 26. O-O Nc7 27. h3 Re8 28. a4 h4 29. gxh4 Rh8 30. Qe3 Qxe3 31. fxe3 Ke6 32. b5 Rxh4 33. Rf4 g5 34. Rd4 Kf7 35. a5 Be6 36. a6 Nd7 37. a7 Rxd4 38. exd4 Nb6 39. e4 Bc4 40. e5 Kg6 41. Be4+ Kf7 42. d5 Ne8 43. Na4 Nxd5 44. a8=Q Nec7 45. Qc6 Bb3 46. b6 Bc4 47. bxc7 Nxc7 48. Qxc7+ Ke8 49. Qxc4 Ke7 50. Qc7+ Ke8 51. Bg6+ Kf8 52. Qf7# 1-0
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_2800"]
+[Black "Arl-2 Pro v2.1"]
+[Result "0-1"]
+[Opening "QGD"]
+
+1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 dxc4 5. e4 Bb4 6. Bg5 c5 7. e5 cxd4 8. Nxd4 Qa5 9. exf6 Bxc3+ 10. Bd2 Qe5+ 11. Ne2 Bxb2 12. fxg7 Qxg7 13. Rb1 c3 14. Bc1 Bd7 15. Qc2 Nc6 16. Bxb2 cxb2 17. Qb3 Rc8 18. Qxb2 Qxb2 19. Rxb2 b6 20. Ng3 Ne5 21. f4 Ng6 22. Rf2 Ke7 23. Bd3 Rhd8 24. O-O f5 25. Re1 Kf7 26. Nf1 Ba4 27. Ba6 Rc3 28. Re3 Rc1 29. Rh3 Kg7 30. Rd3 Rxd3 31. Bxd3 Ne7 32. Rb2 Nd5 33. g3 Nc3 34. Rd2 b5 35. Kg2 Ra1 36. g4 fxg4 37. Ng3 Rxa2 38. Rf2 Rxf2+ 39. Kxf2 b4 40. f5 b3 41. fxe6 b2 42. Nh5+ Kf8 43. Nf6 Ke7 44. Nxg4 h5 45. h4 hxg4 46. h5 Bc6 47. h6 Ne4+ 48. Ke3 Nf6 49. Kf4 g3 50. Kxg3 Be4 51. Bxe4 Nxe4+ 52. Kf4 b1=Q 53. h7 Qh1 54. h8=Q Qxh8 55. Kxe4 Qc3 56. Kf4 Kxe6 57. Kg4 Qe3 58. Kh5 Qg3 59. Kh6 Kf6 60. Kh5 Qh3# 0-1
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-2 Pro v2.1"]
+[Black "Stockfish19_2800"]
+[Result "1-0"]
+[Opening "CaroKann"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nxf6+ exf6 7. Bd3 Bd6 8. Qe2+ Be7 9. c4 h6 10. Bd2 O-O 11. O-O a5 12. Nh4 Bb4 13. Bxh6 Re8 14. Qg4 Bf8 15. Qg3 Nb6 16. Rae1 Bd7 17. Bf4 Rxe1 18. Rxe1 Qc8 19. h3 Be6 20. b3 Qd7 21. Qf3 Qxd4 22. Rd1 f5 23. Bxf5 Qf6 24. Bxe6 Qxe6 25. Qe3 Nc8 26. Qxe6 fxe6 27. Ng6 Ne7 28. Nxf8 Kxf8 29. Rd7 Ke8 30. Rxb7 a4 31. g4 Rd8 32. Bg5 Rd1+ 33. Kg2 Nc8 34. Rxg7 axb3 35. axb3 Kf8 36. Rc7 Rb1 37. Rxc8+ Kf7 38. Rc7+ Ke8 39. h4 Rd1 40. h5 Rd4 41. f3 Rd7 42. Rxd7 Kxd7 43. h6 e5 44. h7 Ke6 45. h8=Q Kd7 46. Qd8+ Ke6 47. Qe7# 1-0
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_2800"]
+[Black "Arl-2 Pro v2.1"]
+[Result "0-1"]
+[Opening "CaroKann"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. f3 exf3 5. Nxf3 Bf5 6. Bd3 Bxd3 7. Qxd3 Nf6 8. Qe2 Nbd7 9. a3 e6 10. Bf4 Qb6 11. Na4 Qa5+ 12. Nc3 Bb4 13. O-O Be7 14. Rad1 Rd8 15. h3 Qb6 16. Bg3 Qxb2 17. Qd3 Nc5 18. Qe3 Ncd7 19. Ne5 Nxe5 20. Bxe5 Qxc2 21. Rd3 Nd5 22. Qf3 f6 23. Bg3 Nxc3 24. Rxc3 Qf5 25. Qxf5 exf5 26. a4 Rxd4 27. Rb3 Rd7 28. Bf2 Kf7 29. a5 c5 30. Rfb1 Rb8 31. Bg3 c4 32. Kf2 cxb3 33. Bxb8 Bc5+ 34. Kf1 Rd3 35. Bf4 Ke6 36. a6 b6 37. Bb8 b5 38. Ke2 Rc3 39. Rd1 b2 40. Rb1 Rb3 41. Kd2 Bd4 42. Bf4 Kd5 43. Kc2 Ra3 44. Rxb2 Bxb2 45. Kxb2 Rxa6 46. Kc3 Ra2 47. Bd2 b4+ 48. Kb3 Rxd2 49. Kxb4 Rxg2 50. h4 f4 51. h5 f3 52. Kb5 f2 53. h6 f1=Q+ 54. Kb4 Qc4+ 55. Ka5 Ra2# 0-1
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-2 Pro v2.1"]
+[Black "Stockfish19_2800"]
+[Result "1-0"]
+[Opening "English"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Bd6 4. g3 Qe7 5. a3 a5 6. Bg2 O-O 7. d4 exd4 8. Nxd4 Bc5 9. Bg5 c6 10. Ne4 Qe5 11. Bxf6 gxf6 12. Nxc5 Qxc5 13. Be4 d5 14. cxd5 Re8 15. Rc1 Qe7 16. Bb1 Qe5 17. Qd3 f5 18. Qe3 Qxe3 19. fxe3 Ra6 20. Rf1 Rxe3 21. Bxf5 Bxf5 22. Nxf5 Re5 23. Rc4 h5 24. d6 f6 25. g4 Rb6 26. b4 c5 27. bxc5 Rb1+ 28. Kf2 Rxf1+ 29. Kxf1 Nd7 30. Ne7+ Kg7 31. c6 bxc6 32. Nxc6 Rd5 33. Rd4 Rxd4 34. Nxd4 hxg4 35. Kf2 f5 36. Nxf5+ Kf6 37. Ne3 Ne5 38. Kg3 Ke6 39. Kf4 Kxd6 40. Kf5 a4 41. Ke4 Ke6 42. Kd4 Kf6 43. Kd5 g3 44. hxg3 Ng6 45. Nc4 Ne7+ 46. Kc5 Nc8 47. e4 Na7 48. e5+ Ke7 49. Kb6 Nc8+ 50. Kb7 Kd7 51. Nb6+ Nxb6 52. Kxb6 Ke6 53. Kb5 Kxe5 54. Kxa4 Ke4 55. Kb5 Kf3 56. a4 Kxg3 57. a5 Kg4 58. a6 Kf3 59. a7 Kg2 60. a8=Q+ Kf2 61. Qe4 Kg1 62. Kc4 Kh2 63. Qg4 Kh1 64. Kd3 Kh2 65. Ke2 Kh1 66. Kf1 Kh2 67. Qg2# 1-0
+
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 2800"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_2800"]
+[Black "Arl-2 Pro v2.1"]
+[Result "0-1"]
+[Opening "English"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 d5 5. d4 exd4 6. Nxd4 Nxd4 7. Qxd4 Be6 8. Bd2 dxc4 9. Qxd8+ Rxd8 10. Nb5 Rd7 11. a4 Ne4 12. Bc3 a6 13. Nd4 Bd5 14. f3 Nxc3 15. bxc3 c5 16. Ne2 Bd6 17. Kf2 Be5 18. Nf4 Bc6 19. Bxc4 Rd2+ 20. Be2 Ke7 21. Ra3 c4 22. Rc1 Rhd8 23. h4 Rb2 24. Ke1 Rdd2 25. Bf1 Bf6 26. Bxc4 Rf2 27. Rb3 Bxh4 28. Rxb2 Rxg2+ 29. Kf1 Rxb2 30. Bd5 Bxa4 31. Nd3 Rd2 32. Be4 a5 33. c4 Bc2 34. Nc5 Rd1+ 35. Rxd1 Bxd1 36. Bb1 Bxf3 37. Nb3 a4 38. Nc1 h5 39. Ne2 Bxe2+ 40. Kxe2 a3 41. Kd3 Bg3 42. Kc3 Bd6 43. e4 Bc5 44. Bd3 Kf6 45. Be2 h4 46. Kc2 Ke5 47. Bd3 h3 48. Be2 Kf4 49. Bf1 Kg3 50. Bxh3 Kxh3 51. Kc3 g5 52. Kb3 g4 53. e5 g3 54. Kc3 g2 55. Kc2 g1=Q 56. Kd3 Qd1+ 57. Kc3 a2 58. Kb2 a1=Q# 0-1
+

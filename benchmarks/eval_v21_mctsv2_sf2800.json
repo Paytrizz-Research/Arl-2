@@ -1,0 +1,15 @@
+{
+  "checkpoint": "checkpoints\\arl2_pro_v21_anneal\\best.pt",
+  "opponent": "Stockfish19_Elo2800",
+  "opponent_elo": 2800,
+  "games": 10,
+  "wins": 7,
+  "draws": 2,
+  "losses": 1,
+  "score_pct": 80.0,
+  "est_elo_diff": 240.8,
+  "est_elo": 3040.8,
+  "avg_ms_per_move": 520.6,
+  "avg_total_sims": 344.5,
+  "avg_reused_visits": 55.7
+}

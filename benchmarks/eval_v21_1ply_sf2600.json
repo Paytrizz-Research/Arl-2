@@ -1,0 +1,19 @@
+{
+  "model": "arl2_pro",
+  "checkpoint": "checkpoints\\arl2_pro_v21_anneal\\best.pt",
+  "mode": "1ply",
+  "loops": 2,
+  "adaptive": true,
+  "paired_openings": true,
+  "opponent": "Stockfish19_Elo2600",
+  "opponent_elo": 2600,
+  "games": 10,
+  "wins": 5,
+  "draws": 4,
+  "losses": 1,
+  "score_pct": 70.0,
+  "est_elo_diff": 147.2,
+  "est_elo": 2747.2,
+  "avg_ms_per_move": 222.96,
+  "avg_loops": 2.75
+}

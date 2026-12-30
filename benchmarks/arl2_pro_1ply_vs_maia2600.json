@@ -1,0 +1,19 @@
+{
+  "model": "arl2_pro",
+  "checkpoint": "checkpoints\\arl2_pro_anneal\\best.pt",
+  "mode": "1ply",
+  "loops": 2,
+  "adaptive": true,
+  "paired_openings": true,
+  "opponent": "Maia3_maia3-79m_Elo2600",
+  "opponent_elo": 2600,
+  "games": 10,
+  "wins": 6,
+  "draws": 3,
+  "losses": 1,
+  "score_pct": 75.0,
+  "est_elo_diff": 190.8,
+  "est_elo": 2790.8,
+  "avg_ms_per_move": 95.01,
+  "avg_loops": 2.12
+}

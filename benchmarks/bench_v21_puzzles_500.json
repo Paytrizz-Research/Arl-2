@@ -1,0 +1,45 @@
+{
+  "checkpoint": "checkpoints\\arl2_pro_v21_anneal\\best.pt",
+  "results": [
+    {
+      "mode": "loops_1",
+      "puzzles": 500,
+      "solved_pct": 79.8,
+      "first_move_pct": 87.6,
+      "avg_loops": 2.34,
+      "ms_per_puzzle": 98.19
+    },
+    {
+      "mode": "loops_2",
+      "puzzles": 500,
+      "solved_pct": 82.4,
+      "first_move_pct": 89.4,
+      "avg_loops": 4.74,
+      "ms_per_puzzle": 147.44
+    },
+    {
+      "mode": "loops_4",
+      "puzzles": 500,
+      "solved_pct": 85.0,
+      "first_move_pct": 90.6,
+      "avg_loops": 9.65,
+      "ms_per_puzzle": 243.91
+    },
+    {
+      "mode": "loops_6",
+      "puzzles": 500,
+      "solved_pct": 83.8,
+      "first_move_pct": 89.8,
+      "avg_loops": 14.36,
+      "ms_per_puzzle": 286.06
+    },
+    {
+      "mode": "adaptive_2_6",
+      "puzzles": 500,
+      "solved_pct": 82.6,
+      "first_move_pct": 90.0,
+      "avg_loops": 10.7,
+      "ms_per_puzzle": 334.12
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arl-chess-v2"
+version = "0.1.0"
+description = "Arl-2: Adaptive Latent-Depth Looped Chessformer neural chess engine by PayTrizz Research"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "PayTrizz Research", email = "research@paytrizz.com" }]
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.4.0",
+    "python-chess>=1.10.0",
+    "numpy>=1.26.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.66.0",
+    "zstandard>=0.22.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

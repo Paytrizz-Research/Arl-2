@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Arl-2 Pro Lichess Control Panel</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">A2</div>
+        <div>
+          <h1>Arl-2 Pro Lichess Panel</h1>
+          <p class="subtitle">PayTrizz Research &middot; Hybrid Rust MCTS v2.2 &middot; Localhost Control</p>
+        </div>
+      </div>
+      <div class="topbar-status">
+        <span id="bot-state-badge" class="status-pill offline" role="status">OFFLINE</span>
+        <span id="bot-uptime" class="mono muted">PID -</span>
+      </div>
+    </header>
+
+    <div id="feedback-banner" class="feedback-banner" role="status" aria-live="polite" hidden></div>
+
+    <main class="dashboard-grid">
+      <section class="panel-card account-card" aria-labelledby="account-heading">
+        <div class="card-head">
+          <h2 id="account-heading">Akun Lichess</h2>
+          <div class="head-actions">
+            <button id="refresh-account-btn" type="button" class="btn btn-secondary btn-sm">Refresh</button>
+          </div>
+        </div>
+
+        <div class="account-identity">
+          <div class="identity-main">
+            <span id="acct-username" class="account-name">Memuat...</span>
+            <span id="acct-bot-badge" class="badge-bot" hidden>BOT</span>
+            <span id="acct-token-source" class="token-source mono">-</span>
+          </div>
+          <div class="identity-links">
+            <a id="acct-profile-link" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer" hidden>Profil</a>
+            <a id="acct-tv-link" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer" hidden>Live TV</a>
+            <a id="active-game-link" class="btn btn-live btn-sm" href="#" target="_blank" rel="noopener noreferrer" hidden>Nonton Game Aktif</a>
+          </div>
+        </div>
+
+        <p id="acct-error" class="error-note" hidden></p>
+
+        <div id="upgrade-cta" class="upgrade-box" hidden>
+          <p>Akun ini belum menjadi <strong>BOT</strong>. Pastikan akun masih <strong>0 game</strong> lalu klik tombol di bawah untuk upgrade permanen.</p>
+          <button id="upgrade-bot-btn" type="button" class="btn btn-purple">Upgrade Akun Jadi BOT</button>
+        </div>
+
+        <div class="perf-grid" id="perf-grid">
+          <div class="perf-tile">
+            <span class="perf-label">Bullet</span>
+            <span class="perf-value" id="perf-bullet">-</span>
+            <span class="perf-games" id="perf-bullet-g">0 game</span>
+          </div>
+          <div class="perf-tile">
+            <span class="perf-label">Blitz</span>
+            <span class="perf-value" id="perf-blitz">-</span>
+            <span class="perf-games" id="perf-blitz-g">0 game</span>
+          </div>
+          <div class="perf-tile">
+            <span class="perf-label">Rapid</span>
+            <span class="perf-value" id="perf-rapid">-</span>
+            <span class="perf-games" id="perf-rapid-g">0 game</span>
+          </div>
+          <div class="perf-tile">
+            <span class="perf-label">Classical</span>
+            <span class="perf-value" id="perf-classical">-</span>
+            <span class="perf-games" id="perf-classical-g">0 game</span>
+          </div>
+        </div>
+
+        <details class="token-details" id="token-details">
+          <summary>Ganti / Simpan Token Lichess (<code>lip_...</code>)</summary>
+          <form id="token-form" class="token-form" aria-label="Simpan token Lichess">
+            <div class="field">
+              <label for="token-input">Personal API Token (scope: <code>challenge:read</code>, <code>challenge:write</code>, <code>bot:play</code>)</label>
+              <div class="password-row">
+                <input
+                  id="token-input"
+                  name="token"
+                  type="password"
+                  required
+                  minlength="8"
+                  autocomplete="off"
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  placeholder="lip_..."
+                >
+                <button id="toggle-token-btn" type="button" class="btn btn-secondary" aria-pressed="false" aria-label="Tampilkan token">Lihat</button>
+              </div>
+              <span class="hint">Disimpan lokal ke <code>chess-2\.lichess_token</code> (gitignored) dan tidak pernah ditampilkan ulang.</span>
+            </div>
+            <button id="save-token-btn" type="submit" class="btn btn-primary btn-sm">Simpan &amp; Cek Akun</button>
+          </form>
+        </details>
+      </section>
+
+      <section class="panel-card presets-card" aria-labelledby="presets-heading">
+        <div class="card-head">
+          <h2 id="presets-heading">Preset 1-Klik</h2>
+          <span class="muted small">Klik untuk mengisi form otomatis</span>
+        </div>
+        <div class="preset-grid" id="preset-grid">
+          <button type="button" class="preset-btn" data-preset="blitz_3_2">
+            <strong>Blitz 3+2 Rated</strong>
+            <span>180+2 &middot; Elo 2200-2950 &middot; 4.5s/move</span>
+          </button>
+          <button type="button" class="preset-btn" data-preset="bullet_1_0">
+            <strong>Bullet 1+0 Rated</strong>
+            <span>60+0 &middot; Elo 2200-2950 &middot; 1.4s/move</span>
+          </button>
+          <button type="button" class="preset-btn" data-preset="bullet_1_1">
+            <strong>Bullet 1+1 Rated</strong>
+            <span>60+1 &middot; Elo 2200-2950 &middot; 2.0s/move</span>
+          </button>
+          <button type="button" class="preset-btn" data-preset="rapid_10_0">
+            <strong>Rapid 10+0 Rated</strong>
+            <span>600+0 &middot; Elo 2200-3000 &middot; 8.5s/move</span>
+          </button>
+          <button type="button" class="preset-btn" data-preset="monster">
+            <strong>Monster 2800-3200</strong>
+            <span>180+2 &middot; Elo 2800-3200 &middot; 5.0s/move</span>
+          </button>
+          <button type="button" class="preset-btn" data-preset="standby">
+            <strong>Standby (Terima Saja)</strong>
+            <span>Auto-match OFF &middot; Terima challenge</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="panel-card config-card" aria-labelledby="config-heading">
+        <div class="card-head">
+          <h2 id="config-heading">Konfigurasi Bot</h2>
+          <span id="assets-summary" class="mono muted small">Book: - | Syzygy: -</span>
+        </div>
+
+        <form id="bot-config-form" aria-labelledby="config-heading">
+          <fieldset class="group-box">
+            <legend>Mode &amp; Kontrol Waktu</legend>
+
+            <div class="radio-row-wrap">
+              <span class="group-label">Kecepatan Auto-Match</span>
+              <div class="radio-pills">
+                <input type="radio" id="sp-bullet" name="match_speed" value="bullet">
+                <label for="sp-bullet">Bullet</label>
+
+                <input type="radio" id="sp-blitz" name="match_speed" value="blitz" checked>
+                <label for="sp-blitz">Blitz</label>
+
+                <input type="radio" id="sp-rapid" name="match_speed" value="rapid">
+                <label for="sp-rapid">Rapid</label>
+
+                <input type="radio" id="sp-classical" name="match_speed" value="classical">
+                <label for="sp-classical">Classical</label>
+              </div>
+            </div>
+
+            <div class="radio-row-wrap">
+              <span class="group-label">Jenis Pertandingan</span>
+              <div class="radio-pills">
+                <input type="radio" id="mode-rated" name="rated_mode" value="rated" checked>
+                <label for="mode-rated">Rated</label>
+
+                <input type="radio" id="mode-casual" name="rated_mode" value="casual">
+                <label for="mode-casual">Casual</label>
+              </div>
+            </div>
+
+            <div class="fields-grid">
+              <div class="field">
+                <label for="clock-limit">Clock Base (detik)</label>
+                <input id="clock-limit" name="clock_limit" type="number" min="15" max="10800" value="180" required>
+              </div>
+              <div class="field">
+                <label for="clock-increment">Increment (detik)</label>
+                <input id="clock-increment" name="clock_increment" type="number" min="0" max="180" value="2" required>
+              </div>
+              <div class="field">
+                <label for="target-min-elo">Target Elo Min</label>
+                <input id="target-min-elo" name="target_min_elo" type="number" min="600" max="3600" value="2200" required>
+              </div>
+              <div class="field">
+                <label for="target-max-elo">Target Elo Max</label>
+                <input id="target-max-elo" name="target_max_elo" type="number" min="600" max="3800" value="2950" required>
+              </div>
+              <div class="field">
+                <label for="match-limit">Limit Game (0 = bebas)</label>
+                <input id="match-limit" name="match_limit" type="number" min="0" max="500" value="0" required>
+              </div>
+              <div class="field">
+                <label for="match-interval">Interval Challenge (dtk)</label>
+                <input id="match-interval" name="match_interval" type="number" min="3" max="120" value="6" required>
+              </div>
+            </div>
+
+            <div class="checks-row">
+              <label class="check-item" for="auto-match">
+                <input id="auto-match" name="auto_match" type="checkbox" checked>
+                <span>Auto-Match bot online</span>
+              </label>
+              <label class="check-item" for="accept-bots">
+                <input id="accept-bots" name="accept_bots" type="checkbox" checked>
+                <span>Terima challenge dari BOT</span>
+              </label>
+              <label class="check-item" for="accept-rated">
+                <input id="accept-rated" name="accept_rated" type="checkbox" checked>
+                <span>Terima challenge Rated</span>
+              </label>
+            </div>
+
+            <div class="checks-wrap">
+              <span class="group-label">Terima challenge masuk untuk speed:</span>
+              <div class="checks-row">
+                <label class="check-item" for="allow-bullet">
+                  <input id="allow-bullet" name="allowed_speeds" type="checkbox" value="bullet" checked>
+                  <span>Bullet</span>
+                </label>
+                <label class="check-item" for="allow-blitz">
+                  <input id="allow-blitz" name="allowed_speeds" type="checkbox" value="blitz" checked>
+                  <span>Blitz</span>
+                </label>
+                <label class="check-item" for="allow-rapid">
+                  <input id="allow-rapid" name="allowed_speeds" type="checkbox" value="rapid" checked>
+                  <span>Rapid</span>
+                </label>
+                <label class="check-item" for="allow-classical">
+                  <input id="allow-classical" name="allowed_speeds" type="checkbox" value="classical" checked>
+                  <span>Classical</span>
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="group-box">
+            <legend>Engine Arl-2 Pro &amp; Hybrid MCTS v2.2</legend>
+
+            <div class="field">
+              <label for="checkpoint-select">Checkpoint Model</label>
+              <select id="checkpoint-select" name="checkpoint" required></select>
+            </div>
+
+            <div class="fields-grid">
+              <div class="field">
+                <label for="max-move-time">Max Move Time (ms)</label>
+                <input id="max-move-time" name="max_move_time_ms" type="number" min="250" max="30000" step="1" value="4500" required>
+              </div>
+              <div class="field">
+                <label for="max-sims">Max Sims</label>
+                <input id="max-sims" name="max_sims" type="number" min="64" max="100000" step="1" value="12000" required>
+              </div>
+              <div class="field">
+                <label for="move-overhead">Move Overhead (ms)</label>
+                <input id="move-overhead" name="move_overhead_ms" type="number" min="100" max="5000" step="1" value="450" required>
+              </div>
+              <div class="field">
+                <label for="book-max-ply">Book Max Ply</label>
+                <input id="book-max-ply" name="book_max_ply" type="number" min="0" max="40" value="16" required>
+              </div>
+              <div class="field">
+                <label for="root-loops">Root Loops (K)</label>
+                <select id="root-loops" name="root_loops">
+                  <option value="2">K=2 (Cepat)</option>
+                  <option value="4" selected>K=4 (Optimal v2.1)</option>
+                  <option value="6">K=6 (Dalam)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="leaf-loops">Leaf Loops (K)</label>
+                <select id="leaf-loops" name="leaf_loops">
+                  <option value="1">K=1 (Ultra Cepat)</option>
+                  <option value="2" selected>K=2 (Optimal)</option>
+                  <option value="4">K=4 (Berat)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="checks-row">
+              <label class="check-item" for="opening-book">
+                <input id="opening-book" name="opening_book" type="checkbox" checked>
+                <span>Opening Book (<code>komodo.bin</code>)</span>
+              </label>
+              <label class="check-item" for="online-tb">
+                <input id="online-tb" name="online_tb" type="checkbox" checked>
+                <span>Online TB 6-7 Buah</span>
+              </label>
+              <label class="check-item" for="use-cuda-graph">
+                <input id="use-cuda-graph" name="use_cuda_graph" type="checkbox" checked>
+                <span>CUDA Graph (B=32)</span>
+              </label>
+              <label class="check-item" for="ponder">
+                <input id="ponder" name="ponder" type="checkbox">
+                <span>Pondering (eksperimental)</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="action-bar">
+            <button id="start-bot-btn" type="submit" class="btn btn-primary btn-lg">Mulai Bot</button>
+            <button id="stop-bot-btn" type="button" class="btn btn-danger btn-lg" disabled>Stop Bot</button>
+          </div>
+        </form>
+      </section>
+
+      <div class="right-column">
+        <section class="panel-card challenge-card" aria-labelledby="challenge-heading">
+          <div class="card-head">
+            <h2 id="challenge-heading">Tantang Manual</h2>
+            <span class="muted small">Pakai waktu &amp; mode di form kiri</span>
+          </div>
+          <form id="challenge-form" class="challenge-form" aria-labelledby="challenge-heading">
+            <div class="field">
+              <label for="challenge-username">Username Lawan</label>
+              <input
+                id="challenge-username"
+                name="username"
+                type="text"
+                required
+                minlength="2"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                placeholder="Contoh: Weiawaga"
+              >
+            </div>
+            <div class="field challenge-color-field">
+              <label for="challenge-color">Warna Kita</label>
+              <select id="challenge-color" name="color">
+                <option value="random" selected>Random</option>
+                <option value="white">Putih</option>
+                <option value="black">Hitam</option>
+              </select>
+            </div>
+            <button id="send-challenge-btn" type="submit" class="btn btn-secondary">Kirim Tantangan</button>
+          </form>
+        </section>
+
+        <section class="panel-card logs-card" aria-labelledby="logs-heading">
+          <div class="card-head">
+            <h2 id="logs-heading">Skor Sesi &amp; Live Log</h2>
+            <div class="head-actions">
+              <label class="check-item small" for="auto-scroll">
+                <input id="auto-scroll" type="checkbox" checked>
+                <span>Auto-scroll</span>
+              </label>
+              <button id="clear-logs-btn" type="button" class="btn btn-secondary btn-sm">Bersihkan</button>
+            </div>
+          </div>
+
+          <div class="session-stats">
+            <div class="stat-pill win">W: <strong id="stat-wins">0</strong></div>
+            <div class="stat-pill draw">D: <strong id="stat-draws">0</strong></div>
+            <div class="stat-pill loss">L: <strong id="stat-losses">0</strong></div>
+            <div class="stat-opp" id="stat-opponent">Menunggu game...</div>
+          </div>
+
+          <div id="log-container" class="log-container mono" role="log" aria-live="off" aria-label="Log output bot"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

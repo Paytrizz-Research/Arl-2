@@ -1,0 +1,37 @@
+{
+  "checkpoint": "checkpoints\\arl2_pro\\best.pt",
+  "results": [
+    {
+      "mode": "loops_1",
+      "puzzles": 500,
+      "solved_pct": 76.6,
+      "first_move_pct": 85.0,
+      "avg_loops": 2.27,
+      "ms_per_puzzle": 61.66
+    },
+    {
+      "mode": "loops_2",
+      "puzzles": 500,
+      "solved_pct": 79.4,
+      "first_move_pct": 87.4,
+      "avg_loops": 4.64,
+      "ms_per_puzzle": 79.66
+    },
+    {
+      "mode": "loops_4",
+      "puzzles": 500,
+      "solved_pct": 79.8,
+      "first_move_pct": 86.6,
+      "avg_loops": 9.21,
+      "ms_per_puzzle": 113.28
+    },
+    {
+      "mode": "adaptive_2_6",
+      "puzzles": 500,
+      "solved_pct": 80.2,
+      "first_move_pct": 87.6,
+      "avg_loops": 9.07,
+      "ms_per_puzzle": 155.28
+    }
+  ]
+}
