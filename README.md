@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/arl2_banner.png" alt="Arl-2 Pro Looped Chessformer Banner" width="100%" />
+</p>
+
 <div align="center">
 
 # Arl-2 Pro: Adaptive Latent-Depth Looped Chessformer
@@ -68,6 +72,10 @@ Trained from scratch with **Muon + AdamW** hybrid optimizer and a **WSD (Warmup-
 
 ## Verified Benchmarks
 
+<p align="center">
+  <img src="assets/arl2_benchmarks.png" alt="Arl-2 Pro Verified Benchmarks" width="100%" />
+</p>
+
 Every local `.json` and `.pgn` match file is published in [`benchmarks/`](benchmarks/). All Stockfish and Maia3 matches use paired openings (playing both White and Black).
 
 ### 1. Official Lichess Live Rating (`BOT Arl2Pro`)
@@ -107,6 +115,32 @@ Source: [`benchmarks/bench_v21_puzzles_500.json`](benchmarks/bench_v21_puzzles_5
 | **Hybrid MCTS v2.2 (`CUDA Graph B=32`)** | Stockfish 19 (`3100`) | `1 / 7 / 2` | **`45.0%`** | **`3,065.1`** | `443.6 ms` | `1,146.3` (`271.7`) | [`json`](benchmarks/eval_v22_mctsv2_sf3100.json) |
 
 Combined 20-game Stockfish 19 `3000 / 3100` average for **Hybrid MCTS v2.2**: **`4W-13D-3L` (`~3,067.8 Elo`)**.
+
+### Highlight Game: Checkmating Stockfish 19 (Elo 3100)
+
+Game #7 from [`benchmarks/eval_v22_mctsv2_sf3100.pgn`](benchmarks/eval_v22_mctsv2_sf3100.pgn) (Caro-Kann, **Arl-2 Pro v2.1 1-0 Stockfish 19 Elo 3100**, finishing with **`101. Ra6#`**):
+
+<p align="center">
+  <img src="assets/arl2_pro_vs_sf3100_win.gif" alt="Arl-2 Pro defeating Stockfish 19 Elo 3100 with 101. Ra6#" width="480" />
+</p>
+
+<details>
+<summary>View Full PGN (Caro-Kann, 101. Ra6#)</summary>
+
+```pgn
+[Event "Arl-2 v2.1 Hybrid MCTS v2 vs SF19 3100"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-2 Pro v2.1"]
+[Black "Stockfish19_3100"]
+[Result "1-0"]
+[Opening "CaroKann"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nf3 e6 7. h4 h6 8. Ne5 Bh7 9. Bd3 Bxd3 10. Qxd3 Nd7 11. Qe2 Ngf6 12. Bf4 Qa5+ 13. c3 Nd5 14. Bd2 Nxe5 15. dxe5 Qb5 16. b3 Qxe2+ 17. Kxe2 Be7 18. c4 Nb4 19. Bc3 c5 20. Ne4 h5 21. Bxb4 cxb4 22. Rhd1 Rc8 23. Rd4 f6 24. Rad1 Rc7 25. exf6 gxf6 26. f4 Rg8 27. Kf3 f5 28. Ng5 Rg6 29. g3 b6 30. Kg2 a5 31. R4d2 a4 32. Nf3 a3 33. Kh3 Ra7 34. Re2 Rb7 35. Rde1 b5 36. Ne5 Rh6 37. Rc2 bxc4 38. Nxc4 Rb5 39. Ne3 Bf6 40. Rc6 Bd4 41. Nc2 Bf2 42. Re2 Bg1 43. Kg2 Ba7 44. Rc4 Rc5 45. Rxb4 Rc3 46. Ne1 Rg6 47. Nf3 Kd8 48. Ng5 e5 49. fxe5 Ke8 50. Ra4 Bb6 51. e6 Be3 52. e7 Rd6 53. Rxa3 Kxe7 54. Nf3 Re6 55. Ra4 Kd7 56. Rb4 f4 57. gxf4 Rf6 58. Rc4 Rxc4 59. Ne5+ Kc7 60. Nxc4 Bxf4 61. Re7+ Kc6 62. a4 Kc5 63. a5 Kb5 64. Rd7 Rc6 65. Kf3 Bc7 66. Rd5+ Kb4 67. Rxh5 Kxb3 68. Nb6 Bd8 69. Rb5+ Kc3 70. h5 Rh6 71. Kg4 Rc6 72. Rf5 Kb4 73. Rd5 Bf6 74. h6 Ba1 75. h7 Rh6 76. Rh5 Rc6 77. Nd7 Rc7 78. Rd5 Ra7 79. Kf5 Ra6 80. Kg5 Re6 81. Nb8 Kc4 82. Rd1 Re7 83. Rxa1 Rxh7 84. a6 Ra7 85. Ra5 Ra8 86. Nc6 Rxa6 87. Ne5+ Kd4 88. Nf3+ Kd3 89. Ne5+ Ke4 90. Rxa6 Kxe5 91. Ra4 Ke6 92. Ra5 Ke7 93. Kf5 Kd6 94. Kf6 Kc6 95. Ke7 Kc7 96. Rc5+ Kb7 97. Kd7 Kb6 98. Rh5 Kb7 99. Rh6 Ka7 100. Kc8 Ka8 101. Ra6# 1-0
+```
+
+</details>
 
 ---
 
